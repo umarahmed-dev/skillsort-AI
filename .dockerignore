@@ -1,0 +1,5 @@
+myv/
+.git/
+__pycache__/
+*.py[cod]
+sample_resumes/
